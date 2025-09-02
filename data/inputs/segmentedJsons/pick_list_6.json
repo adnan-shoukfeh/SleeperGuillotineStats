@@ -1,0 +1,2485 @@
+{
+    "data": {
+        "latest": [
+            {
+                "attachment": {
+                    "data": {
+                        "timestamp": 1756764143
+                    },
+                    "type": "draft_complete"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756764143722,
+                "edited": null,
+                "message_id": "1268364384854343681",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "The draft has ended. Good luck everyone!",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 270,
+                            "player": {
+                                "first_name": "MarShawn",
+                                "injury_status": "IR",
+                                "last_name": "Lloyd",
+                                "news_updated": 1756245911166,
+                                "number": 32,
+                                "player_id": "11581",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Inactive",
+                                "team": "GB",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 15,
+                            "round_pick_no": 18
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 15.18 - Pick: MarShawn Lloyd (RB - GB)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756764142721,
+                "edited": null,
+                "message_id": "1268364380655849472",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.18 - Pick: MarShawn Lloyd (RB - GB)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 269,
+                            "player": {
+                                "first_name": "Damion",
+                                "injury_status": null,
+                                "last_name": "Ratley",
+                                "news_updated": 1640738103677,
+                                "number": 0,
+                                "player_id": "5080",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 15,
+                            "round_pick_no": 17
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.17 - CPU Autopick: Damion Ratley (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762425737,
+                "edited": null,
+                "message_id": "1268357179102994432",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.17 - CPU Autopick: Damion Ratley (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 268,
+                            "player": {
+                                "first_name": "Terry",
+                                "injury_status": null,
+                                "last_name": "Swanson",
+                                "news_updated": 1535742407291,
+                                "number": 42,
+                                "player_id": "5201",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 15,
+                            "round_pick_no": 16
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.16 - CPU Autopick: Terry Swanson (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762424695,
+                "edited": null,
+                "message_id": "1268357174736719873",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.16 - CPU Autopick: Terry Swanson (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 267,
+                            "player": {
+                                "first_name": "Javon",
+                                "injury_status": null,
+                                "last_name": "Leake",
+                                "news_updated": 1629761455183,
+                                "number": 40,
+                                "player_id": "6966",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 15,
+                            "round_pick_no": 15
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.15 - CPU Autopick: Javon Leake (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762423663,
+                "edited": null,
+                "message_id": "1268357170408206336",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.15 - CPU Autopick: Javon Leake (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 266,
+                            "player": {
+                                "first_name": "Keelan",
+                                "injury_status": "Questionable",
+                                "last_name": "Doss",
+                                "news_updated": 1723673761515,
+                                "number": 10,
+                                "player_id": "6032",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 15,
+                            "round_pick_no": 14
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.14 - CPU Autopick: Keelan Doss (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762422637,
+                "edited": null,
+                "message_id": "1268357166100647936",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.14 - CPU Autopick: Keelan Doss (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 265,
+                            "player": {
+                                "first_name": "Sewo",
+                                "injury_status": "Questionable",
+                                "last_name": "Olonilua",
+                                "news_updated": 1651691713690,
+                                "number": 33,
+                                "player_id": "7055",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 15,
+                            "round_pick_no": 13
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.13 - CPU Autopick: Sewo Olonilua (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762421589,
+                "edited": null,
+                "message_id": "1268357161709223936",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.13 - CPU Autopick: Sewo Olonilua (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 264,
+                            "player": {
+                                "first_name": "Andrei",
+                                "injury_status": null,
+                                "last_name": "Iosivas",
+                                "news_updated": 1754614830943,
+                                "number": 80,
+                                "player_id": "10226",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "CIN",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 15,
+                            "round_pick_no": 12
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 15.12 - Pick: Andrei Iosivas (WR - CIN)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762420880,
+                "edited": null,
+                "message_id": "1268357158735454208",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.12 - Pick: Andrei Iosivas (WR - CIN)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 263,
+                            "player": {
+                                "first_name": "Harold",
+                                "injury_status": null,
+                                "last_name": "Fannin",
+                                "news_updated": 1755991542597,
+                                "number": 88,
+                                "player_id": "12506",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "CLE",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 0
+                            },
+                            "round": 15,
+                            "round_pick_no": 11
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.11 - CPU Autopick: Harold Fannin (TE - CLE)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762347479,
+                "edited": null,
+                "message_id": "1268356850869354496",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.11 - CPU Autopick: Harold Fannin (TE - CLE)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 262,
+                            "player": {
+                                "first_name": "Noah",
+                                "injury_status": null,
+                                "last_name": "Gray",
+                                "news_updated": 1736272210886,
+                                "number": 83,
+                                "player_id": "7828",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "KC",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 15,
+                            "round_pick_no": 10
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 15.10 - Pick: Noah Gray (TE - KC)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762346636,
+                "edited": null,
+                "message_id": "1268356847325167616",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.10 - Pick: Noah Gray (TE - KC)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 261,
+                            "player": {
+                                "first_name": "Kenjon",
+                                "injury_status": null,
+                                "last_name": "Barner",
+                                "news_updated": 1670975421639,
+                                "number": 38,
+                                "player_id": "1546",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Inactive",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 9
+                            },
+                            "round": 15,
+                            "round_pick_no": 9
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.9 - CPU Autopick: Kenjon Barner (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762345444,
+                "edited": null,
+                "message_id": "1268356842329751553",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.9 - CPU Autopick: Kenjon Barner (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 260,
+                            "player": {
+                                "first_name": "Juwan",
+                                "injury_status": null,
+                                "last_name": "Johnson",
+                                "news_updated": 1754924109530,
+                                "number": 83,
+                                "player_id": "7002",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "NO",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 15,
+                            "round_pick_no": 8
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.8 - CPU Autopick: Juwan Johnson (TE - NO)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762344409,
+                "edited": null,
+                "message_id": "1268356837992845312",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.8 - CPU Autopick: Juwan Johnson (TE - NO)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 259,
+                            "player": {
+                                "first_name": "Darrell",
+                                "injury_status": null,
+                                "last_name": "Stewart",
+                                "news_updated": 1599408959975,
+                                "number": 80,
+                                "player_id": "7056",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Inactive",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 15,
+                            "round_pick_no": 7
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.7 - CPU Autopick: Darrell Stewart (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762343357,
+                "edited": null,
+                "message_id": "1268356833580425216",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.7 - CPU Autopick: Darrell Stewart (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 258,
+                            "player": {
+                                "first_name": "Jalen",
+                                "injury_status": null,
+                                "last_name": "Milroe",
+                                "news_updated": 1756176907425,
+                                "number": 6,
+                                "player_id": "12510",
+                                "position": "QB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "SEA",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 0
+                            },
+                            "round": 15,
+                            "round_pick_no": 6
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.6 - CPU Autopick: Jalen Milroe (QB - SEA)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762342310,
+                "edited": null,
+                "message_id": "1268356829188988928",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.6 - CPU Autopick: Jalen Milroe (QB - SEA)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 257,
+                            "player": {
+                                "first_name": "Marshaun",
+                                "injury_status": null,
+                                "last_name": "Coprich",
+                                "news_updated": null,
+                                "number": 0,
+                                "player_id": "3531",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 9
+                            },
+                            "round": 15,
+                            "round_pick_no": 5
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.5 - CPU Autopick: Marshaun Coprich (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762341280,
+                "edited": null,
+                "message_id": "1268356824868868096",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.5 - CPU Autopick: Marshaun Coprich (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 256,
+                            "player": {
+                                "first_name": "Cullen",
+                                "injury_status": "Questionable",
+                                "last_name": "Gillaspia",
+                                "news_updated": 1668296436334,
+                                "number": 41,
+                                "player_id": "6293",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Inactive",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 15,
+                            "round_pick_no": 4
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.4 - CPU Autopick: Cullen Gillaspia (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762340247,
+                "edited": null,
+                "message_id": "1268356820536152064",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.4 - CPU Autopick: Cullen Gillaspia (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 255,
+                            "player": {
+                                "first_name": "Larry",
+                                "injury_status": null,
+                                "last_name": "Clark",
+                                "news_updated": null,
+                                "number": 17,
+                                "player_id": "4680",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 15,
+                            "round_pick_no": 3
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.3 - CPU Autopick: Larry Clark (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762339218,
+                "edited": null,
+                "message_id": "1268356816220192768",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.3 - CPU Autopick: Larry Clark (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 254,
+                            "player": {
+                                "first_name": "Elijah",
+                                "injury_status": null,
+                                "last_name": "Mitchell",
+                                "news_updated": 1753659909673,
+                                "number": 25,
+                                "player_id": "7561",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "KC",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 15,
+                            "round_pick_no": 2
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.2 - CPU Autopick: Elijah Mitchell (RB - KC)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762338172,
+                "edited": null,
+                "message_id": "1268356811832971264",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.2 - CPU Autopick: Elijah Mitchell (RB - KC)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 253,
+                            "player": {
+                                "first_name": "Trenton",
+                                "injury_status": null,
+                                "last_name": "Cannon",
+                                "news_updated": 1733445628925,
+                                "number": 23,
+                                "player_id": "5123",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Inactive",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 15,
+                            "round_pick_no": 1
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 15.1 - CPU Autopick: Trenton Cannon (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762337141,
+                "edited": null,
+                "message_id": "1268356807508643840",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 15.1 - CPU Autopick: Trenton Cannon (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 252,
+                            "player": {
+                                "first_name": "Diontae",
+                                "injury_status": null,
+                                "last_name": "Spencer",
+                                "news_updated": 1730239511401,
+                                "number": 14,
+                                "player_id": "5828",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Inactive",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 9
+                            },
+                            "round": 14,
+                            "round_pick_no": 18
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.18 - CPU Autopick: Diontae Spencer (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762336113,
+                "edited": null,
+                "message_id": "1268356803192684544",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.18 - CPU Autopick: Diontae Spencer (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 251,
+                            "player": {
+                                "first_name": "Scott",
+                                "injury_status": null,
+                                "last_name": "Simonson",
+                                "news_updated": 1582605935285,
+                                "number": 83,
+                                "player_id": "2040",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 8
+                            },
+                            "round": 14,
+                            "round_pick_no": 17
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.17 - CPU Autopick: Scott Simonson (TE - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762335064,
+                "edited": null,
+                "message_id": "1268356798797074432",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.17 - CPU Autopick: Scott Simonson (TE - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 250,
+                            "player": {
+                                "first_name": "DaeSean",
+                                "injury_status": null,
+                                "last_name": "Hamilton",
+                                "news_updated": 1700592919473,
+                                "number": 87,
+                                "player_id": "4998",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 14,
+                            "round_pick_no": 16
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.16 - CPU Autopick: DaeSean Hamilton (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762334030,
+                "edited": null,
+                "message_id": "1268356794460155905",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.16 - CPU Autopick: DaeSean Hamilton (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 249,
+                            "player": {
+                                "first_name": "Martez",
+                                "injury_status": null,
+                                "last_name": "Carter",
+                                "news_updated": 1557525014740,
+                                "number": 22,
+                                "player_id": "5138",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 14,
+                            "round_pick_no": 15
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.15 - CPU Autopick: Martez Carter (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762332982,
+                "edited": null,
+                "message_id": "1268356790060318720",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.15 - CPU Autopick: Martez Carter (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 248,
+                            "player": {
+                                "first_name": "Ja'Tavion",
+                                "injury_status": null,
+                                "last_name": "Sanders",
+                                "news_updated": 1754063148625,
+                                "number": 0,
+                                "player_id": "11600",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "CAR",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 14,
+                            "round_pick_no": 14
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.14 - CPU Autopick: Ja'Tavion Sanders (TE - CAR)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762331951,
+                "edited": null,
+                "message_id": "1268356785736007680",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.14 - CPU Autopick: Ja&#39;Tavion Sanders (TE - CAR)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 247,
+                            "player": {
+                                "first_name": "John David",
+                                "injury_status": null,
+                                "last_name": "Moore",
+                                "news_updated": 1557540020337,
+                                "number": 43,
+                                "player_id": "5550",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 14,
+                            "round_pick_no": 13
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.13 - CPU Autopick: John David Moore (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762330916,
+                "edited": null,
+                "message_id": "1268356781399085056",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.13 - CPU Autopick: John David Moore (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 246,
+                            "player": {
+                                "first_name": "Darius",
+                                "injury_status": null,
+                                "last_name": "Slayton",
+                                "news_updated": 1755442522060,
+                                "number": 18,
+                                "player_id": "6149",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "NYG",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 6
+                            },
+                            "round": 14,
+                            "round_pick_no": 12
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.12 - CPU Autopick: Darius Slayton (WR - NYG)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762329882,
+                "edited": null,
+                "message_id": "1268356777062174720",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.12 - CPU Autopick: Darius Slayton (WR - NYG)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 245,
+                            "player": {
+                                "first_name": "Roman",
+                                "injury_status": null,
+                                "last_name": "Wilson",
+                                "news_updated": 1755406818456,
+                                "number": 10,
+                                "player_id": "11630",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "PIT",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 14,
+                            "round_pick_no": 11
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.11 - CPU Autopick: Roman Wilson (WR - PIT)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762328839,
+                "edited": null,
+                "message_id": "1268356772687527936",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.11 - CPU Autopick: Roman Wilson (WR - PIT)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 244,
+                            "player": {
+                                "first_name": "Dominick",
+                                "injury_status": null,
+                                "last_name": "Wood-Anderson",
+                                "news_updated": 1629681048901,
+                                "number": 0,
+                                "player_id": "6993",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 14,
+                            "round_pick_no": 10
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.10 - CPU Autopick: Dominick Wood-Anderson (TE - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762327782,
+                "edited": null,
+                "message_id": "1268356768254132224",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.10 - CPU Autopick: Dominick Wood-Anderson (TE - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 243,
+                            "player": {
+                                "first_name": "Al",
+                                "injury_status": null,
+                                "last_name": "Riles",
+                                "news_updated": null,
+                                "number": 3,
+                                "player_id": "4937",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "IND",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 14,
+                            "round_pick_no": 9
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 14.9 - Pick: Al Riles (WR - IND)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762327264,
+                "edited": null,
+                "message_id": "1268356766077296640",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.9 - Pick: Al Riles (WR - IND)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 242,
+                            "player": {
+                                "first_name": "Marcell",
+                                "injury_status": null,
+                                "last_name": "Ateman",
+                                "news_updated": 1696366832007,
+                                "number": 15,
+                                "player_id": "4942",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 14,
+                            "round_pick_no": 8
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.8 - CPU Autopick: Marcell Ateman (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762223633,
+                "edited": null,
+                "message_id": "1268356331417391104",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.8 - CPU Autopick: Marcell Ateman (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 241,
+                            "player": {
+                                "first_name": "Dyami",
+                                "injury_status": null,
+                                "last_name": "Brown",
+                                "news_updated": 1755617741019,
+                                "number": 5,
+                                "player_id": "7587",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "JAX",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 14,
+                            "round_pick_no": 7
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 14.7 - Pick: Dyami Brown (WR - JAX)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762223130,
+                "edited": null,
+                "message_id": "1268356329307639808",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.7 - Pick: Dyami Brown (WR - JAX)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 240,
+                            "player": {
+                                "first_name": "Jordan",
+                                "injury_status": null,
+                                "last_name": "Chunn",
+                                "news_updated": 1621176003216,
+                                "number": 38,
+                                "player_id": "5168",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Inactive",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 14,
+                            "round_pick_no": 6
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.6 - CPU Autopick: Jordan Chunn (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762199553,
+                "edited": null,
+                "message_id": "1268356230422736896",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.6 - CPU Autopick: Jordan Chunn (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 239,
+                            "player": {
+                                "first_name": "Trestan",
+                                "injury_status": "Questionable",
+                                "last_name": "Ebner",
+                                "news_updated": 1693522226180,
+                                "number": 25,
+                                "player_id": "8189",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 14,
+                            "round_pick_no": 5
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.5 - CPU Autopick: Trestan Ebner (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762198517,
+                "edited": null,
+                "message_id": "1268356226077433857",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.5 - CPU Autopick: Trestan Ebner (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 238,
+                            "player": {
+                                "first_name": "BJ",
+                                "injury_status": null,
+                                "last_name": "Baylor",
+                                "news_updated": 1690320916222,
+                                "number": 36,
+                                "player_id": "8240",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 14,
+                            "round_pick_no": 4
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.4 - CPU Autopick: BJ Baylor (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762197475,
+                "edited": null,
+                "message_id": "1268356221702778880",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.4 - CPU Autopick: BJ Baylor (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 237,
+                            "player": {
+                                "first_name": "Taryn",
+                                "injury_status": null,
+                                "last_name": "Christion",
+                                "news_updated": 1574811036172,
+                                "number": 5,
+                                "player_id": "6489",
+                                "position": "QB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 3
+                            },
+                            "round": 14,
+                            "round_pick_no": 3
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.3 - CPU Autopick: Taryn Christion (QB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762196448,
+                "edited": null,
+                "message_id": "1268356217399422976",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.3 - CPU Autopick: Taryn Christion (QB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 236,
+                            "player": {
+                                "first_name": "Cameron",
+                                "injury_status": null,
+                                "last_name": "Scarlett",
+                                "news_updated": 1629150943666,
+                                "number": 0,
+                                "player_id": "7435",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 14,
+                            "round_pick_no": 2
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 14.2 - CPU Autopick: Cameron Scarlett (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762195419,
+                "edited": null,
+                "message_id": "1268356213079277568",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.2 - CPU Autopick: Cameron Scarlett (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 235,
+                            "player": {
+                                "first_name": "Anthony",
+                                "injury_status": null,
+                                "last_name": "Richardson",
+                                "news_updated": 1755796522813,
+                                "number": 5,
+                                "player_id": "9229",
+                                "position": "QB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "IND",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 14,
+                            "round_pick_no": 1
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 14.1 - Pick: Anthony Richardson (QB - IND)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762194684,
+                "edited": null,
+                "message_id": "1268356209996464128",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 14.1 - Pick: Anthony Richardson (QB - IND)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 234,
+                            "player": {
+                                "first_name": "Ben",
+                                "injury_status": null,
+                                "last_name": "Sinnott",
+                                "news_updated": 1755576335916,
+                                "number": 82,
+                                "player_id": "11596",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "WAS",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 13,
+                            "round_pick_no": 18
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 13.18 - Pick: Ben Sinnott (TE - WAS)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756762185904,
+                "edited": null,
+                "message_id": "1268356173170475008",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.18 - Pick: Ben Sinnott (TE - WAS)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 233,
+                            "player": {
+                                "first_name": "Jalen",
+                                "injury_status": null,
+                                "last_name": "Williams",
+                                "news_updated": null,
+                                "number": 0,
+                                "player_id": "4934",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Inactive",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 13,
+                            "round_pick_no": 17
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 13.17 - CPU Autopick: Jalen Williams (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756761904019,
+                "edited": null,
+                "message_id": "1268354990863290368",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.17 - CPU Autopick: Jalen Williams (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 232,
+                            "player": {
+                                "first_name": "Jaleel",
+                                "injury_status": null,
+                                "last_name": "Scott",
+                                "news_updated": 1620415556016,
+                                "number": 18,
+                                "player_id": "5005",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Inactive",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 13,
+                            "round_pick_no": 16
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 13.16 - CPU Autopick: Jaleel Scott (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756761902957,
+                "edited": null,
+                "message_id": "1268354986408947712",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.16 - CPU Autopick: Jaleel Scott (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 231,
+                            "player": {
+                                "first_name": "Keeon",
+                                "injury_status": null,
+                                "last_name": "Johnson",
+                                "news_updated": 1528127101362,
+                                "number": 0,
+                                "player_id": "4641",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 13,
+                            "round_pick_no": 15
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 13.15 - CPU Autopick: Keeon Johnson (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756761901909,
+                "edited": null,
+                "message_id": "1268354982013317120",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.15 - CPU Autopick: Keeon Johnson (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 230,
+                            "player": {
+                                "first_name": "Josh",
+                                "injury_status": null,
+                                "last_name": "Reynolds",
+                                "news_updated": 1753732215530,
+                                "number": 83,
+                                "player_id": "4171",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "NYJ",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 8
+                            },
+                            "round": 13,
+                            "round_pick_no": 14
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 13.14 - CPU Autopick: Josh Reynolds (WR - NYJ)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756761900868,
+                "edited": null,
+                "message_id": "1268354977642840065",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.14 - CPU Autopick: Josh Reynolds (WR - NYJ)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 229,
+                            "player": {
+                                "first_name": "Theo",
+                                "injury_status": null,
+                                "last_name": "Johnson",
+                                "news_updated": 1756368627109,
+                                "number": 84,
+                                "player_id": "11597",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "NYG",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 13,
+                            "round_pick_no": 13
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 13.13 - CPU Autopick: Theo Johnson (TE - NYG)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756761899818,
+                "edited": null,
+                "message_id": "1268354973238824960",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.13 - CPU Autopick: Theo Johnson (TE - NYG)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 228,
+                            "player": {
+                                "first_name": "Terrance",
+                                "injury_status": null,
+                                "last_name": "Ferguson",
+                                "news_updated": 1755988242322,
+                                "number": 18,
+                                "player_id": "12487",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "LAR",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 0
+                            },
+                            "round": 13,
+                            "round_pick_no": 12
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 13.12 - Pick: Terrance Ferguson (TE - LAR)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756761899080,
+                "edited": null,
+                "message_id": "1268354970143428608",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.12 - Pick: Terrance Ferguson (TE - LAR)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 227,
+                            "player": {
+                                "first_name": "Artavis",
+                                "injury_status": null,
+                                "last_name": "Scott",
+                                "news_updated": 1605747343974,
+                                "number": 0,
+                                "player_id": "4670",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 13,
+                            "round_pick_no": 11
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 13.11 - CPU Autopick: Artavis Scott (WR - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756759716198,
+                "edited": null,
+                "message_id": "1268345814476935168",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.11 - CPU Autopick: Artavis Scott (WR - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 226,
+                            "player": {
+                                "first_name": "Trevor",
+                                "injury_status": null,
+                                "last_name": "Etienne",
+                                "news_updated": 1755837926334,
+                                "number": 23,
+                                "player_id": "12531",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "CAR",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 0
+                            },
+                            "round": 13,
+                            "round_pick_no": 10
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 13.10 - Pick: Trevor Etienne (RB - CAR)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756759715240,
+                "edited": null,
+                "message_id": "1268345810454585344",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.10 - Pick: Trevor Etienne (RB - CAR)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 225,
+                            "player": {
+                                "first_name": "Jalen",
+                                "injury_status": "IR",
+                                "last_name": "McMillan",
+                                "news_updated": 1756253720814,
+                                "number": 15,
+                                "player_id": "11618",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Inactive",
+                                "team": "TB",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 13,
+                            "round_pick_no": 9
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 13.9 - Pick: Jalen McMillan (WR - TB)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756759655316,
+                "edited": null,
+                "message_id": "1268345559115124736",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.9 - Pick: Jalen McMillan (WR - TB)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 224,
+                            "player": {
+                                "first_name": "Cole",
+                                "injury_status": null,
+                                "last_name": "Kmet",
+                                "news_updated": 1755490826023,
+                                "number": 85,
+                                "player_id": "6826",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "CHI",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 13,
+                            "round_pick_no": 8
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 13.8 - CPU Autopick: Cole Kmet (TE - CHI)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756759632050,
+                "edited": null,
+                "message_id": "1268345461534625792",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.8 - CPU Autopick: Cole Kmet (TE - CHI)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 223,
+                            "player": {
+                                "first_name": "Brashard",
+                                "injury_status": null,
+                                "last_name": "Smith",
+                                "news_updated": 1755323409297,
+                                "number": 24,
+                                "player_id": "12455",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "KC",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 0
+                            },
+                            "round": 13,
+                            "round_pick_no": 7
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 13.7 - CPU Autopick: Brashard Smith (RB - KC)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756759630991,
+                "edited": null,
+                "message_id": "1268345457092861952",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.7 - CPU Autopick: Brashard Smith (RB - KC)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 222,
+                            "player": {
+                                "first_name": "Dontae",
+                                "injury_status": null,
+                                "last_name": "Strickland",
+                                "news_updated": 1562127942117,
+                                "number": 34,
+                                "player_id": "6592",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": null,
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 3
+                            },
+                            "round": 13,
+                            "round_pick_no": 6
+                        },
+                        "pick_type": "autopick",
+                        "text": "Pick 13.6 - CPU Autopick: Dontae Strickland (RB - )"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756759629936,
+                "edited": null,
+                "message_id": "1268345452663672832",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 13.6 - CPU Autopick: Dontae Strickland (RB - )",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            }
+        ]
+    }
+}

@@ -1,0 +1,2311 @@
+{
+    "data": {
+        "messages": [
+            {
+                "attachment": {
+                    "data": {
+                        "fixed_height_height": "200",
+                        "fixed_height_mp4": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/200.mp4",
+                        "fixed_height_small_height": "100",
+                        "fixed_height_small_mp4": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/100.mp4",
+                        "fixed_height_small_url": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/100.gif",
+                        "fixed_height_small_webp": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/100.webp",
+                        "fixed_height_small_width": "166",
+                        "fixed_height_url": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/200.gif",
+                        "fixed_height_webp": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/200.webp",
+                        "fixed_height_width": "334",
+                        "fixed_width_height": "120",
+                        "fixed_width_mp4": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/200w.mp4",
+                        "fixed_width_small_height": "60",
+                        "fixed_width_small_mp4": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/100w.mp4",
+                        "fixed_width_small_url": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/100w.gif",
+                        "fixed_width_small_webp": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/100w.webp",
+                        "fixed_width_small_width": "100",
+                        "fixed_width_url": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/200w.gif",
+                        "fixed_width_webp": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/200w.webp",
+                        "fixed_width_width": "200",
+                        "original_height": "288",
+                        "original_mp4": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/giphy.mp4",
+                        "original_url": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/giphy.gif",
+                        "original_webp": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/giphy.webp",
+                        "original_width": "480",
+                        "preview_height": "90",
+                        "preview_mp4": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/giphy-preview.mp4",
+                        "preview_url": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/giphy-preview.gif",
+                        "preview_webp": "https://media4.giphy.com/media/v1.Y2lkPWMzMGQ5MThmcHQwdnVqeDY5cnFubnoyeW44a2d3cjhxOG41dDVvc3dlOXIxMmhkcCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/pFZTlrO0MV6LoWSDXd/giphy-preview.webp",
+                        "preview_width": "150"
+                    },
+                    "type": "giphy"
+                },
+                "author_avatar": "e6440f8d2083d25dd22e1d3f3ba0d36c",
+                "author_display_name": "druckle",
+                "author_id": "993439180719972352",
+                "author_is_bot": false,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756256859123,
+                "edited": null,
+                "message_id": "1266236679035834368",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": null,
+                "reactions": null,
+                "text": "",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 42,
+                            "player": {
+                                "first_name": "Kenneth",
+                                "injury_status": null,
+                                "last_name": "Walker",
+                                "news_updated": 1755852029305,
+                                "number": 9,
+                                "player_id": "8151",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "SEA",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 3
+                            },
+                            "round": 3,
+                            "round_pick_no": 6
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 3.6 - Pick: Kenneth Walker (RB - SEA)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756251319843,
+                "edited": null,
+                "message_id": "1266213445611569152",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 3.6 - Pick: Kenneth Walker (RB - SEA)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 41,
+                            "player": {
+                                "first_name": "Davante",
+                                "injury_status": null,
+                                "last_name": "Adams",
+                                "news_updated": 1749682846880,
+                                "number": 17,
+                                "player_id": "2133",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "LAR",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 11
+                            },
+                            "round": 3,
+                            "round_pick_no": 5
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 3.5 - Pick: Davante Adams (WR - LAR)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756250446949,
+                "edited": null,
+                "message_id": "1266209784424566784",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 3.5 - Pick: Davante Adams (WR - LAR)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 40,
+                            "player": {
+                                "first_name": "Omarion",
+                                "injury_status": null,
+                                "last_name": "Hampton",
+                                "news_updated": 1755403217875,
+                                "number": 8,
+                                "player_id": "12507",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "LAC",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 0
+                            },
+                            "round": 3,
+                            "round_pick_no": 4
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 3.4 - Pick: Omarion Hampton (RB - LAC)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756250171752,
+                "edited": null,
+                "message_id": "1266208630168883200",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 3.4 - Pick: Omarion Hampton (RB - LAC)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 39,
+                            "player": {
+                                "first_name": "Mike",
+                                "injury_status": null,
+                                "last_name": "Evans",
+                                "news_updated": 1755234353488,
+                                "number": 13,
+                                "player_id": "2216",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "TB",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 11
+                            },
+                            "round": 3,
+                            "round_pick_no": 3
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 3.3 - Pick: Mike Evans (WR - TB)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756250061675,
+                "edited": null,
+                "message_id": "1266208168468299776",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 3.3 - Pick: Mike Evans (WR - TB)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 38,
+                            "player": {
+                                "first_name": "Marvin",
+                                "injury_status": null,
+                                "last_name": "Harrison",
+                                "news_updated": 1755577535916,
+                                "number": 18,
+                                "player_id": "11628",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "ARI",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 3,
+                            "round_pick_no": 2
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 3.2 - Pick: Marvin Harrison (WR - ARI)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756249939206,
+                "edited": null,
+                "message_id": "1266207654796087296",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 3.2 - Pick: Marvin Harrison (WR - ARI)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 37,
+                            "player": {
+                                "first_name": "Alvin",
+                                "injury_status": null,
+                                "last_name": "Kamara",
+                                "news_updated": 1755979240855,
+                                "number": 41,
+                                "player_id": "4035",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "NO",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 8
+                            },
+                            "round": 3,
+                            "round_pick_no": 1
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 3.1 - Pick: Alvin Kamara (RB - NO)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756247542763,
+                "edited": null,
+                "message_id": "1266197603385622528",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 3.1 - Pick: Alvin Kamara (RB - NO)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 36,
+                            "player": {
+                                "first_name": "Tee",
+                                "injury_status": null,
+                                "last_name": "Higgins",
+                                "news_updated": 1755804324165,
+                                "number": 5,
+                                "player_id": "6801",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "CIN",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 2,
+                            "round_pick_no": 18
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.18 - Pick: Tee Higgins (WR - CIN)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756247526451,
+                "edited": null,
+                "message_id": "1266197534968139776",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.18 - Pick: Tee Higgins (WR - CIN)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 35,
+                            "player": {
+                                "first_name": "George",
+                                "injury_status": null,
+                                "last_name": "Kittle",
+                                "news_updated": 1755994842967,
+                                "number": 85,
+                                "player_id": "4217",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "SF",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 8
+                            },
+                            "round": 2,
+                            "round_pick_no": 17
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.17 - Pick: George Kittle (TE - SF)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756224867512,
+                "edited": null,
+                "message_id": "1266102496493834240",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.17 - Pick: George Kittle (TE - SF)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 34,
+                            "player": {
+                                "first_name": "Jayden",
+                                "injury_status": null,
+                                "last_name": "Daniels",
+                                "news_updated": 1755960338929,
+                                "number": 5,
+                                "player_id": "11566",
+                                "position": "QB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "WAS",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 2,
+                            "round_pick_no": 16
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.16 - Pick: Jayden Daniels (QB - WAS)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756223471877,
+                "edited": null,
+                "message_id": "1266096642772180992",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.16 - Pick: Jayden Daniels (QB - WAS)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 33,
+                            "player": {
+                                "first_name": "Jaxon",
+                                "injury_status": null,
+                                "last_name": "Smith-Njigba",
+                                "news_updated": 1755320408757,
+                                "number": 11,
+                                "player_id": "9488",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "SEA",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 2,
+                            "round_pick_no": 15
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.15 - Pick: Jaxon Smith-Njigba (WR - SEA)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756223435121,
+                "edited": null,
+                "message_id": "1266096488606351360",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.15 - Pick: Jaxon Smith-Njigba (WR - SEA)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 32,
+                            "player": {
+                                "first_name": "Garrett",
+                                "injury_status": null,
+                                "last_name": "Wilson",
+                                "news_updated": 1755402017676,
+                                "number": 5,
+                                "player_id": "8146",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "NYJ",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 3
+                            },
+                            "round": 2,
+                            "round_pick_no": 14
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.14 - Pick: Garrett Wilson (WR - NYJ)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756223103304,
+                "edited": null,
+                "message_id": "1266095096864985088",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.14 - Pick: Garrett Wilson (WR - NYJ)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 31,
+                            "player": {
+                                "first_name": "Terry",
+                                "injury_status": null,
+                                "last_name": "McLaurin",
+                                "news_updated": 1756137355259,
+                                "number": 17,
+                                "player_id": "5927",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "WAS",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 6
+                            },
+                            "round": 2,
+                            "round_pick_no": 13
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.13 - Pick: Terry McLaurin (WR - WAS)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756223029889,
+                "edited": null,
+                "message_id": "1266094788940136448",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.13 - Pick: Terry McLaurin (WR - WAS)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "timestamp": 1756216800
+                    },
+                    "type": "draft_resume"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756216800851,
+                "edited": null,
+                "message_id": "1266068662461149184",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "This draft has resumed.",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "timestamp": 1756177200
+                    },
+                    "type": "draft_pause"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756177200555,
+                "edited": null,
+                "message_id": "1265902566785437696",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "This draft has been paused.",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 30,
+                            "player": {
+                                "first_name": "Jalen",
+                                "injury_status": null,
+                                "last_name": "Hurts",
+                                "news_updated": 1755918934751,
+                                "number": 1,
+                                "player_id": "6904",
+                                "position": "QB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "PHI",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 2,
+                            "round_pick_no": 12
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.12 - Pick: Jalen Hurts (QB - PHI)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756174896106,
+                "edited": null,
+                "message_id": "1265892901221580800",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.12 - Pick: Jalen Hurts (QB - PHI)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 29,
+                            "player": {
+                                "first_name": "Joe",
+                                "injury_status": null,
+                                "last_name": "Burrow",
+                                "news_updated": 1755718514841,
+                                "number": 9,
+                                "player_id": "6770",
+                                "position": "QB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "CIN",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 2,
+                            "round_pick_no": 11
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.11 - Pick: Joe Burrow (QB - CIN)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756174331966,
+                "edited": null,
+                "message_id": "1265890535046909952",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.11 - Pick: Joe Burrow (QB - CIN)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 28,
+                            "player": {
+                                "first_name": "Josh",
+                                "injury_status": null,
+                                "last_name": "Allen",
+                                "news_updated": 1755793823351,
+                                "number": 17,
+                                "player_id": "4984",
+                                "position": "QB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "BUF",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 7
+                            },
+                            "round": 2,
+                            "round_pick_no": 10
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.10 - Pick: Josh Allen (QB - BUF)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756173052019,
+                "edited": null,
+                "message_id": "1265885166560104448",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.10 - Pick: Josh Allen (QB - BUF)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 27,
+                            "player": {
+                                "first_name": "Lamar",
+                                "injury_status": "Questionable",
+                                "last_name": "Jackson",
+                                "news_updated": 1756144804715,
+                                "number": 8,
+                                "player_id": "4881",
+                                "position": "QB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "BAL",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 7
+                            },
+                            "round": 2,
+                            "round_pick_no": 9
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.9 - Pick: Lamar Jackson (QB - BAL)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756169346917,
+                "edited": null,
+                "message_id": "1265869626240155648",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.9 - Pick: Lamar Jackson (QB - BAL)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 26,
+                            "player": {
+                                "first_name": "Trey",
+                                "injury_status": null,
+                                "last_name": "McBride",
+                                "news_updated": 1754798756593,
+                                "number": 85,
+                                "player_id": "8130",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "ARI",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 3
+                            },
+                            "round": 2,
+                            "round_pick_no": 8
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.8 - Pick: Trey McBride (TE - ARI)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756169319048,
+                "edited": null,
+                "message_id": "1265869509349097472",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.8 - Pick: Trey McBride (TE - ARI)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 25,
+                            "player": {
+                                "first_name": "Tyreek",
+                                "injury_status": "Questionable",
+                                "last_name": "Hill",
+                                "news_updated": 1755709214366,
+                                "number": 10,
+                                "player_id": "3321",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "MIA",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 9
+                            },
+                            "round": 2,
+                            "round_pick_no": 7
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.7 - Pick: Tyreek Hill (WR - MIA)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756167800898,
+                "edited": null,
+                "message_id": "1265863141762281472",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.7 - Pick: Tyreek Hill (WR - MIA)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 24,
+                            "player": {
+                                "first_name": "Ladd",
+                                "injury_status": null,
+                                "last_name": "McConkey",
+                                "news_updated": 1755402317727,
+                                "number": 15,
+                                "player_id": "11635",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "LAC",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 2,
+                            "round_pick_no": 6
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.6 - Pick: Ladd McConkey (WR - LAC)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756167364707,
+                "edited": null,
+                "message_id": "1265861312248819712",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.6 - Pick: Ladd McConkey (WR - LAC)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 23,
+                            "player": {
+                                "first_name": "Kyren",
+                                "injury_status": null,
+                                "last_name": "Williams",
+                                "news_updated": 1754410224695,
+                                "number": 23,
+                                "player_id": "8150",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "LAR",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 3
+                            },
+                            "round": 2,
+                            "round_pick_no": 5
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.5 - Pick: Kyren Williams (RB - LAR)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756166573946,
+                "edited": null,
+                "message_id": "1265857995552608256",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.5 - Pick: Kyren Williams (RB - LAR)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 22,
+                            "player": {
+                                "first_name": "Chase",
+                                "injury_status": null,
+                                "last_name": "Brown",
+                                "news_updated": 1755567035327,
+                                "number": 30,
+                                "player_id": "9224",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "CIN",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 2,
+                            "round_pick_no": 4
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.4 - Pick: Chase Brown (RB - CIN)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756166489783,
+                "edited": null,
+                "message_id": "1265857642547380224",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.4 - Pick: Chase Brown (RB - CIN)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 21,
+                            "player": {
+                                "first_name": "Jonathan",
+                                "injury_status": null,
+                                "last_name": "Taylor",
+                                "news_updated": 1755430520126,
+                                "number": 28,
+                                "player_id": "6813",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "IND",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 2,
+                            "round_pick_no": 3
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.3 - Pick: Jonathan Taylor (RB - IND)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756166280322,
+                "edited": null,
+                "message_id": "1265856764004286465",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.3 - Pick: Jonathan Taylor (RB - IND)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 20,
+                            "player": {
+                                "first_name": "De'Von",
+                                "injury_status": "Questionable",
+                                "last_name": "Achane",
+                                "news_updated": 1756018245431,
+                                "number": 28,
+                                "player_id": "9226",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "MIA",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 2,
+                            "round_pick_no": 2
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.2 - Pick: De'Von Achane (RB - MIA)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756165404082,
+                "edited": null,
+                "message_id": "1265853088787349504",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.2 - Pick: De&#39;Von Achane (RB - MIA)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 19,
+                            "player": {
+                                "first_name": "A.J.",
+                                "injury_status": "Questionable",
+                                "last_name": "Brown",
+                                "news_updated": 1755897332066,
+                                "number": 11,
+                                "player_id": "5859",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "PHI",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 6
+                            },
+                            "round": 2,
+                            "round_pick_no": 1
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 2.1 - Pick: A.J. Brown (WR - PHI)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756165300514,
+                "edited": null,
+                "message_id": "1265852654391672832",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 2.1 - Pick: A.J. Brown (WR - PHI)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 18,
+                            "player": {
+                                "first_name": "Brock",
+                                "injury_status": null,
+                                "last_name": "Bowers",
+                                "news_updated": 1755392116426,
+                                "number": 89,
+                                "player_id": "11604",
+                                "position": "TE",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "LV",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 1,
+                            "round_pick_no": 18
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.18 - Pick: Brock Bowers (TE - LV)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756165299309,
+                "edited": null,
+                "message_id": "1265852649341722624",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.18 - Pick: Brock Bowers (TE - LV)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 17,
+                            "player": {
+                                "first_name": "Bucky",
+                                "injury_status": null,
+                                "last_name": "Irving",
+                                "news_updated": 1755399617616,
+                                "number": 7,
+                                "player_id": "11584",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "TB",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 1,
+                            "round_pick_no": 17
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.17 - Pick: Bucky Irving (RB - TB)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756165176652,
+                "edited": null,
+                "message_id": "1265852134876778496",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.17 - Pick: Bucky Irving (RB - TB)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 16,
+                            "player": {
+                                "first_name": "Josh",
+                                "injury_status": null,
+                                "last_name": "Jacobs",
+                                "news_updated": 1755992442684,
+                                "number": 8,
+                                "player_id": "5850",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "GB",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 6
+                            },
+                            "round": 1,
+                            "round_pick_no": 16
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.16 - Pick: Josh Jacobs (RB - GB)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756159301710,
+                "edited": null,
+                "message_id": "1265827493584064512",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.16 - Pick: Josh Jacobs (RB - GB)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 15,
+                            "player": {
+                                "first_name": "Drake",
+                                "injury_status": null,
+                                "last_name": "London",
+                                "news_updated": 1746028232784,
+                                "number": 5,
+                                "player_id": "8112",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "ATL",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 3
+                            },
+                            "round": 1,
+                            "round_pick_no": 15
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.15 - Pick: Drake London (WR - ATL)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756158734594,
+                "edited": null,
+                "message_id": "1265825114922946560",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.15 - Pick: Drake London (WR - ATL)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 14,
+                            "player": {
+                                "first_name": "Christian",
+                                "injury_status": null,
+                                "last_name": "McCaffrey",
+                                "news_updated": 1755993942807,
+                                "number": 23,
+                                "player_id": "4034",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "SF",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 8
+                            },
+                            "round": 1,
+                            "round_pick_no": 14
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.14 - Pick: Christian McCaffrey (RB - SF)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756158684815,
+                "edited": null,
+                "message_id": "1265824906138882048",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.14 - Pick: Christian McCaffrey (RB - SF)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 13,
+                            "player": {
+                                "first_name": "Brian",
+                                "injury_status": null,
+                                "last_name": "Thomas",
+                                "news_updated": 1755462624288,
+                                "number": 7,
+                                "player_id": "11631",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "JAX",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 1,
+                            "round_pick_no": 13
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.13 - Pick: Brian Thomas (WR - JAX)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756152870948,
+                "edited": null,
+                "message_id": "1265800521013280768",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.13 - Pick: Brian Thomas (WR - JAX)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 12,
+                            "player": {
+                                "first_name": "Ashton",
+                                "injury_status": null,
+                                "last_name": "Jeanty",
+                                "news_updated": 1756014044379,
+                                "number": 2,
+                                "player_id": "12527",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "LV",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 0
+                            },
+                            "round": 1,
+                            "round_pick_no": 12
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.12 - Pick: Ashton Jeanty (RB - LV)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756152697945,
+                "edited": null,
+                "message_id": "1265799795386097664",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.12 - Pick: Ashton Jeanty (RB - LV)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 11,
+                            "player": {
+                                "first_name": "Puka",
+                                "injury_status": null,
+                                "last_name": "Nacua",
+                                "news_updated": 1753203934146,
+                                "number": 12,
+                                "player_id": "9493",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "LAR",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 1,
+                            "round_pick_no": 11
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.11 - Pick: Puka Nacua (WR - LAR)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756152677437,
+                "edited": null,
+                "message_id": "1265799709369315328",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.11 - Pick: Puka Nacua (WR - LAR)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 10,
+                            "player": {
+                                "first_name": "Nico",
+                                "injury_status": null,
+                                "last_name": "Collins",
+                                "news_updated": 1755381315510,
+                                "number": 12,
+                                "player_id": "7569",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "HOU",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 1,
+                            "round_pick_no": 10
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.10 - Pick: Nico Collins (WR - HOU)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756140343494,
+                "edited": null,
+                "message_id": "1265747977062862848",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.10 - Pick: Nico Collins (WR - HOU)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 9,
+                            "player": {
+                                "first_name": "CeeDee",
+                                "injury_status": null,
+                                "last_name": "Lamb",
+                                "news_updated": 1755906033409,
+                                "number": 88,
+                                "player_id": "6786",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "DAL",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 1,
+                            "round_pick_no": 9
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.9 - Pick: CeeDee Lamb (WR - DAL)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756140186991,
+                "edited": null,
+                "message_id": "1265747320641703936",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.9 - Pick: CeeDee Lamb (WR - DAL)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 8,
+                            "player": {
+                                "first_name": "Malik",
+                                "injury_status": "Questionable",
+                                "last_name": "Nabers",
+                                "news_updated": 1755623142341,
+                                "number": 1,
+                                "player_id": "11632",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "NYG",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 1
+                            },
+                            "round": 1,
+                            "round_pick_no": 8
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.8 - Pick: Malik Nabers (WR - NYG)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756140058095,
+                "edited": null,
+                "message_id": "1265746780012691456",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.8 - Pick: Malik Nabers (WR - NYG)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 7,
+                            "player": {
+                                "first_name": "Amon-Ra",
+                                "injury_status": null,
+                                "last_name": "St. Brown",
+                                "news_updated": 1753119325430,
+                                "number": 14,
+                                "player_id": "7547",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "DET",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 1,
+                            "round_pick_no": 7
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.7 - Pick: Amon-Ra St. Brown (WR - DET)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756137813450,
+                "edited": null,
+                "message_id": "1265737365289193472",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.7 - Pick: Amon-Ra St. Brown (WR - DET)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 6,
+                            "player": {
+                                "first_name": "Derrick",
+                                "injury_status": null,
+                                "last_name": "Henry",
+                                "news_updated": 1755977440793,
+                                "number": 22,
+                                "player_id": "3198",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "BAL",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 9
+                            },
+                            "round": 1,
+                            "round_pick_no": 6
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.6 - Pick: Derrick Henry (RB - BAL)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756136529997,
+                "edited": null,
+                "message_id": "1265731982101327872",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.6 - Pick: Derrick Henry (RB - BAL)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "timestamp": 1756130400
+                    },
+                    "type": "draft_resume"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756130400470,
+                "edited": null,
+                "message_id": "1265706273001705472",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "This draft has resumed.",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 5,
+                            "player": {
+                                "first_name": "Saquon",
+                                "injury_status": null,
+                                "last_name": "Barkley",
+                                "news_updated": 1755918934747,
+                                "number": 26,
+                                "player_id": "4866",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "PHI",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 7
+                            },
+                            "round": 1,
+                            "round_pick_no": 5
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.5 - Pick: Saquon Barkley (RB - PHI)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756090928750,
+                "edited": null,
+                "message_id": "1265540716604428288",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.5 - Pick: Saquon Barkley (RB - PHI)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "timestamp": 1756090800
+                    },
+                    "type": "draft_pause"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756090800277,
+                "edited": null,
+                "message_id": "1265540177753808896",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "This draft has been paused.",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 4,
+                            "player": {
+                                "first_name": "Justin",
+                                "injury_status": "Questionable",
+                                "last_name": "Jefferson",
+                                "news_updated": 1755547532093,
+                                "number": 18,
+                                "player_id": "6794",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "MIN",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 5
+                            },
+                            "round": 1,
+                            "round_pick_no": 4
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.4 - Pick: Justin Jefferson (WR - MIN)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756090678855,
+                "edited": null,
+                "message_id": "1265539668473028608",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.4 - Pick: Justin Jefferson (WR - MIN)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 3,
+                            "player": {
+                                "first_name": "Jahmyr",
+                                "injury_status": null,
+                                "last_name": "Gibbs",
+                                "news_updated": 1752590430274,
+                                "number": 0,
+                                "player_id": "9221",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "DET",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 1,
+                            "round_pick_no": 3
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.3 - Pick: Jahmyr Gibbs (RB - DET)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756090653050,
+                "edited": null,
+                "message_id": "1265539560234823680",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.3 - Pick: Jahmyr Gibbs (RB - DET)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 2,
+                            "player": {
+                                "first_name": "Bijan",
+                                "injury_status": null,
+                                "last_name": "Robinson",
+                                "news_updated": 1753579562669,
+                                "number": 7,
+                                "player_id": "9509",
+                                "position": "RB",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "ATL",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 2
+                            },
+                            "round": 1,
+                            "round_pick_no": 2
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.2 - Pick: Bijan Robinson (RB - ATL)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756089807456,
+                "edited": null,
+                "message_id": "1265536013556531200",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "Pick 1.2 - Pick: Bijan Robinson (RB - ATL)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "pick_data": {
+                            "pick_no": 1,
+                            "player": {
+                                "first_name": "Ja'Marr",
+                                "injury_status": null,
+                                "last_name": "Chase",
+                                "news_updated": 1755575435724,
+                                "number": 1,
+                                "player_id": "7564",
+                                "position": "WR",
+                                "sport": "nfl",
+                                "status": "Active",
+                                "team": "CIN",
+                                "team_abbr": null,
+                                "team_changed_at": null,
+                                "years_exp": 4
+                            },
+                            "round": 1,
+                            "round_pick_no": 1
+                        },
+                        "pick_type": "user_pick",
+                        "text": "Pick 1.1 - Pick: Ja'Marr Chase (WR - CIN)"
+                    },
+                    "type": "draft_pick"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756083789007,
+                "edited": null,
+                "message_id": "1265510770351808512",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": {
+                    "eyes": 1
+                },
+                "text": "Pick 1.1 - Pick: Ja&#39;Marr Chase (WR - CIN)",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            },
+            {
+                "attachment": {
+                    "data": {
+                        "timestamp": 1756083640
+                    },
+                    "type": "draft_begin"
+                },
+                "author_avatar": null,
+                "author_display_name": "sys",
+                "author_id": "166666666666666666",
+                "author_is_bot": true,
+                "author_real_name": null,
+                "author_role_id": null,
+                "created": 1756083640495,
+                "edited": null,
+                "message_id": "1265510147451539456",
+                "parent_id": "1264073505587068929",
+                "parent_type": "draft",
+                "pinned": false,
+                "reactions": null,
+                "text": "This draft has begun!",
+                "text_map": {
+                    "flairs": {
+                        "data": [],
+                        "type": "flair"
+                    }
+                },
+                "user_reactions": null
+            }
+        ]
+    }
+}
